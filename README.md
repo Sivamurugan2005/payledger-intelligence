@@ -177,10 +177,3 @@ payledger-intelligence/
   .gitignore
 ```
 
-## Limitations and extensions
-
-This is a portfolio simulation, not a production payment processor or fraud prevention system. The dataset is deterministic and artificial, not representative of real fraud prevalence. It uses one currency, a fixed fee model, full-batch classification of an append-only staging table, and an event-time rather than ingestion-time snapshot. The data does not capture chargebacks, real-time detection, processor batch balances or full accounting entries. Cohorts start at first observed captured payment, not necessarily first lifetime purchase; the newest cohort/month may be incomplete. Rolling averages operate on observed days. The late-event metric does not establish the exact first time a payment became fully reconciled. Risk thresholds are illustrative and not calibrated. SQLite was chosen for portable reproducibility; PostgreSQL migration, incremental watermarks, role-based access, and a BI dashboard are potential next steps, not implemented features.
-
-## Interview preparation
-
-Be able to explain why currency uses integer minor units; how one-to-many settlement events are aggregated before joins; how duplicate prevention differs from data validation; why overdue shortfall must not net against overpayments; how RANGE differs from ROWS; and how to verify an index with EXPLAIN QUERY PLAN. Run the project, inspect the source, modify a report and understand the results before presenting it as your own work. Disclose AI assistance if required by the employer.
