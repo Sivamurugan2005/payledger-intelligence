@@ -1,0 +1,2 @@
+attempts,captured_payments,gross_inr,fees_inr,expected_inr,settled_inr,match_pct,overdue_exceptions,overdue_shortfall_inr
+25000,23077,143563757.53,1790612.94,141773144.59,129185237.37,83.94,3657,12456339.41

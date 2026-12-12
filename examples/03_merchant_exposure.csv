@@ -1,0 +1,21 @@
+merchant_id,merchant_name,category,captured_count,overdue_count,overdue_shortfall_inr,overpayment_inr,exposure_rank
+64,Merchant 064,Services,87,24,183405.98,250.0,1
+23,Merchant 023,Electronics,102,20,177452.29,200.0,2
+105,Merchant 105,Retail,104,27,176575.41,450.0,3
+110,Merchant 110,Retail,82,22,174459.6,200.0,4
+141,Merchant 141,Food,100,19,170793.25,150.0,5
+73,Merchant 073,Electronics,103,22,164694.83,250.0,6
+142,Merchant 142,Travel,83,17,157788.97,200.0,7
+16,Merchant 016,Food,88,11,152710.28,0.0,8
+27,Merchant 027,Travel,100,19,148294.57,500.0,9
+245,Merchant 245,Retail,100,13,147809.06,200.0,10
+235,Merchant 235,Retail,100,13,147735.73,0.0,11
+157,Merchant 157,Travel,99,14,147460.78,0.0,12
+63,Merchant 063,Electronics,99,14,147204.26,250.0,13
+32,Merchant 032,Travel,88,18,146752.76,250.0,14
+94,Merchant 094,Services,84,12,144109.15,0.0,15
+42,Merchant 042,Travel,83,18,143914.31,250.0,16
+188,Merchant 188,Electronics,83,12,143283.0,0.0,17
+79,Merchant 079,Services,100,12,139812.97,0.0,18
+31,Merchant 031,Food,100,15,132018.02,200.0,19
+223,Merchant 223,Electronics,100,22,79952.12,200.0,20
